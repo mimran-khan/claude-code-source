@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Claude Code Leaked | 512K Lines of Anthropic's AI Agent Source Code Exposed</title>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SW4GRWXV31"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SW4GRWXV31');</script>
     <meta name="description" content="The complete decompiled source of Anthropic's agentic coding CLI accidentally leaked via npm. 512,000+ lines of TypeScript, 40+ AI tools, 85+ commands. Full technical deep dive into how Claude Code works.">
     <meta name="keywords" content="Claude Code, Anthropic, AI coding assistant, source code leak, TypeScript, agentic AI, LLM tools, Claude API, AI agent architecture, npm leak">
     <meta name="author" content="Mohammed Imran Khan">
@@ -2363,7 +2366,7 @@
     <!-- Disclaimer Banner -->
     <div class="disclaimer-banner" id="disclaimer">
         <div class="disclaimer-content">
-            <span class="disclaimer-text"><strong>Educational Only</strong> — Analysis of leaked source code. Not affiliated with Anthropic.</span>
+            <span class="disclaimer-text"><strong>Educational Only</strong> - Analysis of leaked source code. Not affiliated with Anthropic.</span>
             <span class="april-fools-tag"><i class="fas fa-jester"></i> April Fools? Leaked March 31!</span>
         </div>
     </div>
@@ -2406,7 +2409,7 @@
                     <h1>The Complete Source of <span class="gradient-text">Claude Code</span> Exposed</h1>
                     <p class="hero-description">
                         Anthropic accidentally shipped a source map in their npm package, exposing 512,000+ lines of TypeScript. 
-                        This is the most advanced AI coding assistant ever built — and now we can see exactly how it works.
+                        This is the most advanced AI coding assistant ever built, and now we can see exactly how it works.
                     </p>
                     <div class="hero-stats">
                         <div class="stat">
@@ -2456,7 +2459,7 @@
                                 <div class="code-dot yellow"></div>
                                 <div class="code-dot green"></div>
                             </div>
-                            <div class="code-title">query.ts — The Agentic Loop</div>
+                            <div class="code-title">query.ts - The Agentic Loop</div>
                         </div>
                         <div class="code-body">
 <pre><span style="color:#C586C0">async function*</span> <span style="color:#DCDCAA">queryLoop</span>(params): <span style="color:#4EC9B0">AsyncGenerator</span> {
@@ -2941,11 +2944,11 @@
                     <h3><span class="number">02</span> 5-Layer Context Management</h3>
                     <p>Context limits are the Achilles' heel of AI assistants. Claude Code implements <strong>five cascading strategies</strong> that work together. Users never see "context limit exceeded."</p>
                     <ul>
-                        <li><strong>Layer 1: History Snip</strong> — Remove old conversation turns</li>
-                        <li><strong>Layer 2: Microcompact</strong> — Compress verbose tool results</li>
-                        <li><strong>Layer 3: Context Collapse</strong> — Summarize sections while preserving detail</li>
-                        <li><strong>Layer 4: Auto-Compact</strong> — Proactive summarization before hitting limits</li>
-                        <li><strong>Layer 5: Reactive Compact</strong> — Emergency compaction on 413 errors</li>
+                        <li><strong>Layer 1: History Snip</strong> - Remove old conversation turns</li>
+                        <li><strong>Layer 2: Microcompact</strong> - Compress verbose tool results</li>
+                        <li><strong>Layer 3: Context Collapse</strong> - Summarize sections while preserving detail</li>
+                        <li><strong>Layer 4: Auto-Compact</strong> - Proactive summarization before hitting limits</li>
+                        <li><strong>Layer 5: Reactive Compact</strong> - Emergency compaction on 413 errors</li>
                     </ul>
                     <div class="highlight">
                         <p><strong>Key insight:</strong> Each layer handles what the previous one couldn't. If snipping isn't enough, microcompact kicks in. And so on.</p>
@@ -2955,7 +2958,7 @@
                 <!-- Innovation 3 -->
                 <div class="deep-dive-section" data-aos="fade-up">
                     <h3><span class="number">03</span> Build-Time Feature Elimination</h3>
-                    <p>Using Bun's <code>feature()</code> function, Anthropic can <strong>completely remove code</strong> from builds based on feature flags. Not disabled — eliminated.</p>
+                    <p>Using Bun's <code>feature()</code> function, Anthropic can <strong>completely remove code</strong> from builds based on feature flags. Not disabled. Eliminated.</p>
                     <div class="code-block">
 <pre><span class="keyword">import</span> { feature } <span class="keyword">from</span> <span class="string">'bun:bundle'</span>;
 
@@ -2974,7 +2977,7 @@
                     <p>AI that can execute code is inherently risky. Claude Code's permission system includes:</p>
                     <ul>
                         <li><strong>Permission Modes:</strong> Default (ask everything), Plan (read-only), Auto (approve safe actions)</li>
-                        <li><strong>Per-Tool Rules:</strong> Always allow, always deny, always ask — per tool/command</li>
+                        <li><strong>Per-Tool Rules:</strong> Always allow, always deny, always ask - per tool/command</li>
                         <li><strong>Denial Tracking:</strong> After N denials, stop asking and assume "no"</li>
                         <li><strong>Security Classification:</strong> Every tool feeds into an automated classifier</li>
                     </ul>
@@ -3051,7 +3054,7 @@ When debugging, follow these steps:
             </div>
 
             <div class="agentic-intro" data-aos="fade-up">
-                <p>Everyone claims "agentic AI" now. It's a buzzword. But Claude Code genuinely earns that label — and the source code proves it. Here's what separates a true agent from a chatbot with extra steps:</p>
+                <p>Everyone claims "agentic AI" now. It's a buzzword. But Claude Code genuinely earns that label, and the source code proves it. Here's what separates a true agent from a chatbot with extra steps:</p>
             </div>
 
             <div class="agentic-grid">
@@ -3074,7 +3077,7 @@ When debugging, follow these steps:
                         <div class="agentic-card-icon"><i class="fas fa-brain"></i></div>
                         <h3>Persistent Memory</h3>
                     </div>
-                    <p>The memdir system stores project knowledge, user preferences, and learned patterns. Selective retrieval based on current context — not just chat history.</p>
+                    <p>The memdir system stores project knowledge, user preferences, and learned patterns. Selective retrieval based on current context, not just chat history.</p>
                 </div>
                 <div class="agentic-card" data-aos="fade-up" data-aos-delay="300">
                     <div class="agentic-card-header">
@@ -3322,7 +3325,7 @@ When debugging, follow these steps:
                 <div class="timeline-item" data-aos="fade-right">
                     <div class="timeline-content">
                         <div class="timeline-dot"></div>
-                        <div class="timeline-date">March 31, 2026 — Morning</div>
+                        <div class="timeline-date">March 31, 2026 - Morning</div>
                         <h4>npm Publish</h4>
                         <p>Anthropic publishes Claude Code v2.1.88 to npm with source map accidentally included.</p>
                     </div>
